@@ -113,6 +113,7 @@ Surveying calculation
 
 Mixed
 
+#. `Projections demo <projections.ipynb>`_ (Jupyter notebook)
 #. `Create time/data plot <lessons/time_data_plot.rst>`_ (Python)
 #. `Find prime numbers <../python/effective_algorithms.ipynb>`_ (Jupyter notebook)
 #. `Find prime numbers <lessons/prime.rst>`_ (Octave, Python)
